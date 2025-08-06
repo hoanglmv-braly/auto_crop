@@ -1,0 +1,7 @@
+# requirements.txt
+fastapi
+uvicorn[standard]
+numpy
+opencv-python-headless
+ultralytics
+python-multipart
